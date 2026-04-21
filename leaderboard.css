@@ -1,0 +1,40 @@
+*{
+    background-color: #212121;
+    
+}
+.topheading {
+    text-align: center;
+    margin-top: 20px;
+    color:silver;
+    background-color: 333; /* Change background color to silver */
+}
+.leaderboard {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.leaderboard th, .leaderboard td {
+    padding: 8px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+.leaderboard tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.heading {
+    background-color: #060606;
+    color: gold;
+    
+}
+.columns{
+    background-color: #473c3c;
+    color:silver;
+}
+.leaderboard th:nth-child(3), .leaderboard td:nth-child(3) {
+    width: 40%; 
+}
+

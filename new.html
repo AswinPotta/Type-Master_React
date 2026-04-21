@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Test</title>
+    <link rel="stylesheet" href="new.css">
+</head>
+<body>
+    <div class="box center">
+        <h1 id="heading" style="font-size: 36px; color: #ffd369;">Typing Speed Test</h1>
+        <div class="limits-box">
+            <span class="yellow">Time Limit:</span> 30 seconds
+        </div>
+        <div class="text-display" id="sentence">
+            Press the start button to begin.
+        </div>
+        <input type="text" id="inputField" disabled oninput="checkInput()">
+        <button id="startButton" onclick="startTest()">Start</button>
+        <div id="timer" class="center">Time: 0s</div>
+        <div id="result" class="center"></div>
+    </div>
+
+    <div class="center">
+        <br>
+        <br>
+        <button class="button" onclick="redirectToSelection()">Go to Selection</button>
+    </div>
+    
+    
+
+    <script src="script.js"></script>
+</body>
+</html>

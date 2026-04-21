@@ -1,0 +1,115 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #212121;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+}
+
+.container {
+    background-color: #52575d;
+    border: 3px solid #212121;
+    border-radius: 30px;
+    padding: 60px;
+    box-sizing: border-box;
+    width: 650px;
+    height: 660px;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    border: 2px solid #FCF6F5;
+    border-radius: 10px;
+    background-color: #fff;
+    color: #333;
+    outline: none;
+    transition: border-color 0.3s ease;
+    margin-top: 15px;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #ffd369;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    color: #FCF6F5;
+    font-size: 20px;
+}
+
+.google-button {
+    display: inline-block;
+    background-color: #5c83d9;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 15px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    margin-top: 20px;
+    width: 100%;
+    text-align: center;
+}
+
+.google-button:hover {
+    background-color: #2c68eb;
+}
+
+.google-icon {
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+.or-text {
+    color: #FCF6F5;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.create-button {
+    background-color: #d4bf49;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 13px 203px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 7px;
+    text-align: center;
+}
+
+.create-button:hover {
+    background-color: #ffd700;
+}
+
+
+.signup-text {
+    margin-top: 20px;
+    color: gold;
+    text-align: center;
+}
+
+.signup-text a {
+    color: #FFD700;
+}
